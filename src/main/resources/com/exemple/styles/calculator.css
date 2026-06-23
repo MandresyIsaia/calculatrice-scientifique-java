@@ -1,0 +1,266 @@
+/* =============================================
+   STYLE HO AN'NY CALCULATRICE SCIENTIFIQUE
+   Commentaire rehetra amin'ny teny Malagasy
+   ============================================= */
+
+/* --- RACINE CONTAINER (Container lehibe) --- */
+/* Mametraka ny loko fototra sy ny padding */
+.root-container {
+    /* Loko ambadika mainty marevaka */
+    -fx-background-color: #1a1a2e;
+    /* Mametraka padding manodidina */
+    -fx-padding: 12;
+}
+
+/* --- DISPLAY CONTAINER (Container écran) --- */
+/* Style ho an'ny container ny écran */
+.display-container {
+    /* Loko ambadika somary mazava kokoa */
+    -fx-background-color: #16213e;
+    /* Joron-trano boribory */
+    -fx-background-radius: 16;
+    /* Mametraka padding anatiny */
+    -fx-padding: 20 16 16 16;
+}
+
+/* --- HISTORY LABEL (Label tantara) --- */
+/* Style ho an'ny label mampiseho ny tantara */
+.history-label {
+    /* Loko soratra volom-boankazo maivana */
+    -fx-text-fill: #8899aa;
+    /* Haben'ny soratra */
+    -fx-font-size: 14px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Alignement amin'ny havanana */
+    -fx-alignment: center-right;
+}
+
+/* --- DISPLAY (Écran lehibe) --- */
+/* Style ho an'ny écran mampiseho ny isa */
+.display {
+    /* Loko ambadika mangarahara */
+    -fx-background-color: transparent;
+    /* Loko soratra fotsy */
+    -fx-text-fill: #e8e8e8;
+    /* Haben'ny soratra lehibe */
+    -fx-font-size: 40px;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Alignement amin'ny havanana */
+    -fx-alignment: center-right;
+    /* Mametraka padding */
+    -fx-padding: 8 4 8 4;
+    /* Tsy misy border */
+    -fx-border-color: transparent;
+    /* Tsy misy ombra rehefa focused */
+    -fx-focus-color: transparent;
+    /* Tsy misy faint-focus */
+    -fx-faint-focus-color: transparent;
+    /* Tsy misy highlight */
+    -fx-highlight-fill: #0a3d62;
+    /* Loko soratra ao anaty highlight */
+    -fx-highlight-text-fill: white;
+}
+
+/* Rehefa focused ny display */
+.display:focused {
+    /* Tsy misy loko focus */
+    -fx-focus-color: transparent;
+    /* Tsy misy faint focus */
+    -fx-faint-focus-color: transparent;
+    /* Tsy misy border */
+    -fx-border-color: transparent;
+    /* Loko ambadika tsy miova */
+    -fx-background-color: transparent;
+}
+
+/* --- SCIENTIFIC GRID (Grille scientifique) --- */
+/* Style ho an'ny faritra bouton scientifique */
+.scientific-grid {
+    /* Mametraka padding ambany */
+    -fx-padding: 4 0 4 0;
+}
+
+/* --- BOUTON SCIENTIFIQUE --- */
+/* Style ho an'ny bouton scientifique (sin, cos, ...) */
+.scientific-button {
+    /* Loko ambadika manga marevaka */
+    -fx-background-color: #1b2838;
+    /* Loko soratra manga maivana */
+    -fx-text-fill: #56ccf2;
+    /* Haben'ny soratra */
+    -fx-font-size: 13px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Joron-trano boribory */
+    -fx-background-radius: 10;
+    /* Cursor tanana rehefa eo ambony */
+    -fx-cursor: hand;
+    /* Mametraka padding */
+    -fx-padding: 8 4 8 4;
+}
+
+/* Rehefa mandeha eo ambony ny bouton scientifique ny sagona */
+.scientific-button:hover {
+    /* Loko ambadika mazava kokoa */
+    -fx-background-color: #243447;
+    /* Loko soratra mazava kokoa */
+    -fx-text-fill: #6dd5fa;
+}
+
+/* Rehefa tsindrina ny bouton scientifique */
+.scientific-button:pressed {
+    /* Loko ambadika maizina kokoa */
+    -fx-background-color: #0f1923;
+    /* Loko soratra fotsy */
+    -fx-text-fill: #ffffff;
+}
+
+/* --- BOUTON ISA (Number buttons) --- */
+/* Style ho an'ny bouton isa (0-9, ., +/−) */
+.number-button {
+    /* Loko ambadika mainty somary mazava */
+    -fx-background-color: #2d2d44;
+    /* Loko soratra fotsy */
+    -fx-text-fill: #e8e8e8;
+    /* Haben'ny soratra */
+    -fx-font-size: 20px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Joron-trano boribory */
+    -fx-background-radius: 14;
+    /* Cursor tanana */
+    -fx-cursor: hand;
+    /* Transition malefaka rehefa miova */
+    -fx-background-insets: 0;
+}
+
+/* Rehefa mandeha eo ambony ny bouton isa ny sagona */
+.number-button:hover {
+    /* Loko ambadika mazava kokoa */
+    -fx-background-color: #3d3d5c;
+}
+
+/* Rehefa tsindrina ny bouton isa */
+.number-button:pressed {
+    /* Loko ambadika maizina */
+    -fx-background-color: #1e1e30;
+    /* Habe somary mihena */
+    -fx-scale-x: 0.96;
+    /* Habe somary mihena */
+    -fx-scale-y: 0.96;
+}
+
+/* --- BOUTON OPÉRATION --- */
+/* Style ho an'ny bouton opération (+, -, ×, ÷) */
+.operator-button {
+    /* Loko ambadika volom-boankazo marevaka */
+    -fx-background-color: #e07c24;
+    /* Loko soratra fotsy */
+    -fx-text-fill: #ffffff;
+    /* Haben'ny soratra */
+    -fx-font-size: 22px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Joron-trano boribory */
+    -fx-background-radius: 14;
+    /* Cursor tanana */
+    -fx-cursor: hand;
+}
+
+/* Rehefa mandeha eo ambony ny bouton opération ny sagona */
+.operator-button:hover {
+    /* Loko ambadika mazava kokoa */
+    -fx-background-color: #f0922e;
+}
+
+/* Rehefa tsindrina ny bouton opération */
+.operator-button:pressed {
+    /* Loko ambadika maizina kokoa */
+    -fx-background-color: #c06a1a;
+    /* Habe somary mihena */
+    -fx-scale-x: 0.96;
+    /* Habe somary mihena */
+    -fx-scale-y: 0.96;
+}
+
+/* --- BOUTON EGALY (=) --- */
+/* Style ho an'ny bouton égal */
+.equals-button {
+    /* Loko ambadika maintso marevaka */
+    -fx-background-color: #27ae60;
+    /* Loko soratra fotsy */
+    -fx-text-fill: #ffffff;
+    /* Haben'ny soratra */
+    -fx-font-size: 22px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Joron-trano boribory */
+    -fx-background-radius: 14;
+    /* Cursor tanana */
+    -fx-cursor: hand;
+}
+
+/* Rehefa mandeha eo ambony ny bouton égal ny sagona */
+.equals-button:hover {
+    /* Loko ambadika mazava kokoa */
+    -fx-background-color: #2ecc71;
+}
+
+/* Rehefa tsindrina ny bouton égal */
+.equals-button:pressed {
+    /* Loko ambadika maizina kokoa */
+    -fx-background-color: #1e8449;
+    /* Habe somary mihena */
+    -fx-scale-x: 0.96;
+    /* Habe somary mihena */
+    -fx-scale-y: 0.96;
+}
+
+/* --- BOUTON CONTRÔLE --- */
+/* Style ho an'ny bouton contrôle (C, ⌫, %) */
+.control-button {
+    /* Loko ambadika mena marevaka */
+    -fx-background-color: #3a3a5c;
+    /* Loko soratra mena maivana */
+    -fx-text-fill: #ff6b6b;
+    /* Haben'ny soratra */
+    -fx-font-size: 18px;
+    /* Karazana soratra */
+    -fx-font-family: "Segoe UI", "SF Pro Display", sans-serif;
+    /* Karazana soratra matanjaka */
+    -fx-font-weight: bold;
+    /* Joron-trano boribory */
+    -fx-background-radius: 14;
+    /* Cursor tanana */
+    -fx-cursor: hand;
+}
+
+/* Rehefa mandeha eo ambony ny bouton contrôle ny sagona */
+.control-button:hover {
+    /* Loko ambadika mazava kokoa */
+    -fx-background-color: #4a4a6c;
+    /* Loko soratra mazava kokoa */
+    -fx-text-fill: #ff8585;
+}
+
+/* Rehefa tsindrina ny bouton contrôle */
+.control-button:pressed {
+    /* Loko ambadika maizina kokoa */
+    -fx-background-color: #2a2a44;
+    /* Habe somary mihena */
+    -fx-scale-x: 0.96;
+    /* Habe somary mihena */
+    -fx-scale-y: 0.96;
+}
